@@ -58,8 +58,8 @@ assembler/
 │   ├── asm_example4.s       # UART 명령 셸 소스. HELP, LED, HEX, SW, TIMER 명령을 처리
 │   └── asm_example4.bin     # UART 명령 셸을 조립한 바이너리 (2,380바이트)
 │
-```
 └── images/                  # 동작설명.md에서 사용하는 그림
     ├── image1.svg           # 전체 구조도. main(), 두 패스, 심볼·명령어 테이블, 인코더의 관계
     ├── image2.png           # Pass 2 상세도. 라벨 주소와 인코딩 정보를 조회해 prog.bin을 만드는 과정
     └── image3.png           # Pass 1 상세도. 소스를 읽어 메모리를 배치하고 라벨 주소를 기록하는 과정
+```
